@@ -119,6 +119,8 @@ University of California, Berkeley, School of Law
 
 The research is independently developed. The views expressed are those of the author and do not necessarily represent UC Berkeley or its affiliated institutions.
 
+Supporting institutional documentation is available in [Institutional References](./institutional-references/).
+
 ## Open Governance and Intellectual Property
 
 AEG is intended to advance accessible, vendor-neutral governance infrastructure.
@@ -131,7 +133,7 @@ KYND AI's proprietary commercial runtime and implementation materials are outsid
 
 Founder: [liviaching.com](https://liviaching.com)
 
-GitHub: [github.com/kynd-ai](https://github.com/kynd-ai)
+GitHub: [github.com/KYND-AI/aeg-standard](https://github.com/KYND-AI/aeg-standard)
 
 ---
 
